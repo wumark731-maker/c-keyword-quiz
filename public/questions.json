@@ -1,0 +1,222 @@
+[
+  {
+    "question": "C 語言中用來宣告整數的關鍵字是？",
+    "options": [
+      "int",
+      "float",
+      "char",
+      "double"
+    ],
+    "answer": 0,
+    "category": "基礎"
+  },
+  {
+    "question": "printf() 函式需要哪個標頭檔？",
+    "options": [
+      "stdlib.h",
+      "stdio.h",
+      "string.h",
+      "math.h"
+    ],
+    "answer": 1,
+    "category": "基礎"
+  },
+  {
+    "question": "C 語言每個一般敘述通常以哪個符號結尾？",
+    "options": [
+      "。",
+      "; ",
+      ":",
+      ","
+    ],
+    "answer": 1,
+    "category": "基礎"
+  },
+  {
+    "question": "下列哪個是單行註解？",
+    "options": [
+      "//",
+      "/*",
+      "##",
+      "<!--"
+    ],
+    "answer": 0,
+    "category": "基礎"
+  },
+  {
+    "question": "scanf() 常用來做什麼？",
+    "options": [
+      "輸出資料",
+      "輸入資料",
+      "配置記憶體",
+      "結束程式"
+    ],
+    "answer": 1,
+    "category": "基礎"
+  },
+  {
+    "question": "哪個型態用來儲存單一字元？",
+    "options": [
+      "int",
+      "float",
+      "char",
+      "long"
+    ],
+    "answer": 2,
+    "category": "基礎"
+  },
+  {
+    "question": "if 敘述主要用途是？",
+    "options": [
+      "重複執行",
+      "條件判斷",
+      "宣告函式",
+      "配置記憶體"
+    ],
+    "answer": 1,
+    "category": "基礎"
+  },
+  {
+    "question": "for 通常屬於哪一種結構？",
+    "options": [
+      "選擇",
+      "迴圈",
+      "指標",
+      "檔案"
+    ],
+    "answer": 1,
+    "category": "基礎"
+  },
+  {
+    "question": "陣列索引通常從幾開始？",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "依編譯器"
+    ],
+    "answer": 0,
+    "category": "基礎"
+  },
+  {
+    "question": "字串結尾的字元是？",
+    "options": [
+      "空白",
+      "換行",
+      "\\0",
+      "\\n"
+    ],
+    "answer": 2,
+    "category": "基礎"
+  },
+  {
+    "question": "取址運算子是？",
+    "options": [
+      "*",
+      "&",
+      "%",
+      "!"
+    ],
+    "answer": 1,
+    "category": "指標"
+  },
+  {
+    "question": "指標變數通常用哪個符號宣告？",
+    "options": [
+      "&",
+      "*",
+      "#",
+      "@"
+    ],
+    "answer": 1,
+    "category": "指標"
+  },
+  {
+    "question": "malloc() 宣告在哪個標頭檔？",
+    "options": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "ctype.h"
+    ],
+    "answer": 1,
+    "category": "記憶體"
+  },
+  {
+    "question": "free() 的用途是？",
+    "options": [
+      "釋放動態記憶體",
+      "建立陣列",
+      "印出字串",
+      "讀取檔案"
+    ],
+    "answer": 0,
+    "category": "記憶體"
+  },
+  {
+    "question": "sizeof 的功能是？",
+    "options": [
+      "取得大小（位元組）",
+      "取得地址",
+      "比較字串",
+      "配置記憶體"
+    ],
+    "answer": 0,
+    "category": "基礎"
+  },
+  {
+    "question": "函式的 return 通常用來？",
+    "options": [
+      "重複程式",
+      "回傳結果",
+      "宣告變數",
+      "輸入資料"
+    ],
+    "answer": 1,
+    "category": "函式"
+  },
+  {
+    "question": "while 迴圈會在何時繼續？",
+    "options": [
+      "條件為真",
+      "條件為假",
+      "只執行一次",
+      "編譯失敗"
+    ],
+    "answer": 0,
+    "category": "迴圈"
+  },
+  {
+    "question": "switch 常搭配哪個關鍵字結束個別分支？",
+    "options": [
+      "stop",
+      "break",
+      "exit",
+      "continue"
+    ],
+    "answer": 1,
+    "category": "選擇"
+  },
+  {
+    "question": "結構宣告使用哪個關鍵字？",
+    "options": [
+      "union",
+      "struct",
+      "enum",
+      "typedef"
+    ],
+    "answer": 1,
+    "category": "結構"
+  },
+  {
+    "question": "字串處理函式 strlen() 位於？",
+    "options": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "math.h"
+    ],
+    "answer": 2,
+    "category": "字串"
+  }
+]
